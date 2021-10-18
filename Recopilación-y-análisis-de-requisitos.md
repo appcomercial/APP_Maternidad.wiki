@@ -8,7 +8,7 @@ Datos requeridos  por el sistema.
 1. Etapa que se encuentra
    * Buscando quedar embarazada
    * Embarazada (indica tiempo que estima dar a luz)
-   * Posparto
+   * Pos-parto
 
 1. Fecha de Vuelta al trabajo
    * Fecha
@@ -16,69 +16,47 @@ Datos requeridos  por el sistema.
    * No volveré a trabajar hasta nuevo aviso
 
 
+1. Nombre de bebe  `Oportunidad de agregar más de 4` 
+1. Fecha de Nacimiento
+1. Género (Nina, Nino, No binario)
+1. Tipo de lactancia:
+  * Lactancia 
+  * Fórmula
+  * Lactancia diferida
+  * Lactancia mixta
 
-• 1. Nombre de bebe
-a)
-Oportunidad de agregar mas de 4
-• 2. Fecha de Nacimiento
-• 3. Genero (Nina, Nino, No binario)
-• Tipo de lactancia:
-		a) Lactancia
-		b) Formula
-		c) Lactancia diferida
-		d) Lactancia mixta
-• Peso y medida (kg o lb) (in o cm) **** medidas estandar
+1. Peso y medida (kg o lb) (in o cm) **** medidas estándar
 
 
-• Resumen de perfil:
-Favor de incluir cuanto tiempo tiene bebe (segun informacion la mama registro)
-a) Ya sea este embarazada
-b) Ya sea este posparto
+# Resumen de perfil:
+Favor de incluir cuanto tiempo tiene bebe (según información que la mamá registro)
+a) Ya sea esta embarazada
+b) Ya sea este pos-parto
 
-• Promocion de “Consigue una pompa” con foto de una pompa de nuestra tienda
-• Mostrar los blogs que subimos
+1. Promoción de “Consigue una pompa” con foto de una pompa de nuestra tienda
+1. Mostrar los blogs que subimos
 
-Sistema de entradas 
+1. Sistema de entradas 
 
-• Le mostrara en resumen todo lo que ella colocara. 
-Por ejemplo:
-
-Datos se recopilan diariamente 
-
-Lactancia artificial y lactancia natural 
-
-a) Tiempo en extracción *** Cronometro
-
-*** tiempo en dejar la leche fórmula ***
-
-b) Tiempo en lactancia  ** Cronometro
---------------------------------------------------------------
-
-c) Hora que brindo biberón    *** recopilar fecha hora  automatico 					   	
-soporta múltiples entradas 
-
-d) Oz que produjo en la extracción 				   	
-onzas por cada ceno extracción lactancia  **** recopilar cantidad por cada ceno 
-
-e) Cantidad de veces que cambio el panal    ccantidad veces cambio de pañal	
-soporta múltiple diario
-
-
-f) Horas que el bebe durmió  				horas manual 					
-soporta múltiple diario
-
-g) Cambio de medida  
-medida estatura soporta mensual {medida posible de tamaño}   medida manuial 
-
-h) Cambio en el peso del bebe
-medida estatura soporta semanal  {medida posible de tamaño}   manual 
+1. Le mostrara en resumen todo lo que ella colocara. 
+  * Ejemplo:
+     * Datos se recopilan diariamente 
+     * Lactancia artificial y lactancia natural 
+     * Tiempo en extracción `Cronometro tiempo en dejar la leche fórmula`
+     * Tiempo en lactancia  `Cronometro`
+     * Hora que brindo biberón `recopilar fecha hora  automática soporta múltiples entradas` 
+     * Oz `onzas` que produjo en la extracción onzas por cada ceno extracción lactancia `recopilar cantidad por cada ceno `
+     * Cantidad de veces que cambio el pañal `soporta múltiples entradas diarias`
+     * Horas que el bebe durmió  `horas manuales soporta múltiple diario`
+     * Cambio de medida `soporta mensual {medida posible de tamaño} inserción manual de la medida` `medida estatura soporta semanal`
+     * Cambio en el peso del bebe `Recopilación de los datos "Inserción manual"`
 
 
 
 
 =============================================
 i) Contracciones
-Soporta  no es requerido     solo si esta envarasada 
+Soporta  no es requerido     solo si esta embarazada 
 
 
-ginecologo informacion 
+ginecólogo información 
