@@ -1,3 +1,3 @@
 ## ¡Bienvenido a la wiki de APP_Maternidad!
 
-Encuentras aquí  todos los componentes necesarios para el ciclo  de vida de la aplicación.
+El wiki tiene como propósito tener una documentación en línea donde todos los colaboradores pueden editar contenido y mantener una copia de cambios en el tiempo. Esto garantiza que todas las versiones de las páginas wiki estarán disponibles tal y como se escribieron en su momento y así se evita la perdida de información. De paso se analiza como ha cambiado todo desde la primera vez que se comenzó el proyecto. Siéntase libre de navegar por las páginas del wiki leer y en caso de encontrar errores semánticos, ortográficos, cronológicos u otro tipo de error  en esta wiki  puede hacer el cambio directamente y los cambios serán aplicados automáticamente. Recordemos que debemos tener una buena comunicación. 
