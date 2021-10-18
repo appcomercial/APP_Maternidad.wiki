@@ -1,6 +1,3 @@
-https://www.tutorialspoint.com/sdlc/index.htm
-https://www.tutorialspoint.com/es/software_engineering/index.htm
-
 
 ## SDLC - Modelo de cascada
 ## SDLC - Modelo iterativo
