@@ -1,14 +1,19 @@
-• 1. Edad
-• 2. Genero
-		a)femenino, Masculino, Otro (especifique)
-• 3. Etapa que se encuentra
-		a) Buscando quedar embarazada
-		b) Embarazada (indica tiempo que estima dar a luz)
-		c) Posparto
-• 4. Fecha de Vuelta al trabajo
-		a) Fecha
-		b) No lo se/ No aplica
-		c) No volvere a trabajar hasta nuevo aviso
+Datos requeridos  por el sistema. 
+1. Edad
+1. Género
+   * Femenino 
+   * Masculino 
+   * Otro (especifique)
+
+1. Etapa que se encuentra
+   * Buscando quedar embarazada
+   * Embarazada (indica tiempo que estima dar a luz)
+   * Posparto
+
+1. Fecha de Vuelta al trabajo
+   * Fecha
+   * No lo se/ No aplica
+   * No volveré a trabajar hasta nuevo aviso
 
 
 
