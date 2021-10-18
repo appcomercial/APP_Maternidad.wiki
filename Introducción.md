@@ -16,5 +16,20 @@ Desarrollo de la aplicación en un ambiente profesional. Donde el cliente  y los
 
 
 ### HITOS
+* Los recursos de terceros deben evaluarse tales como librerías componentes prediseñados plantillas etc. …   
+* Los procesos de investigación  para la buena toma de decisiones es fundamental.
+* La documentación parte del proceso, ya sea dentro del código fuente de la aplicación  como en el wiki.
+* Uso de metodologías en el ciclo de vida del sistema.  
 
 
+
+SDLC - Modelo de cascada
+SDLC - Modelo iterativo
+SDLC - Modelo en espiral
+SDLC - Modelo V
+SDLC - Modelo de Big Bang
+SDLC - Modelo ágil
+SDLC - Modelo RAD
+SDLC - Prototipo de software
+
+`SDLC es un proceso que consta de una serie de actividades planificadas para desarrollar o modificar los productos de software.`
