@@ -27,18 +27,23 @@
 
 1. Peso y medida (kg o lb) (in o cm) **** medidas estándar
 
+***
 
 # Resumen de perfil:
+
 1. Favor de incluir cuanto tiempo tiene bebe (según información que la mamá registro)
+
   * Ya sea esta embarazada
   * Ya sea este pos-parto
 
 1. Promoción de “Consigue una pompa” con foto de una pompa de nuestra tienda
+
 1. Mostrar los blogs que subimos
 
 1. Sistema de entradas 
 
 1. Le mostrara en resumen todo lo que ella colocara. 
+
   * Ejemplo:
     * Datos se recopilan diariamente 
     * Lactancia artificial y lactancia natural 
@@ -51,6 +56,5 @@
     * Cambio de medida `soporta mensual {medida posible de tamaño} inserción manual de la medida` `medida estatura soporta semanal`
     * Cambio en el peso del bebe `Recopilación de los datos "Inserción manual"`
     * Contracciones `No es requerido "solo si esta embarazada"` 
-
 
 1. Información del ginecólogo `Se nesesita mas informacion sobre los campos requeridos` 
