@@ -1,0 +1,1 @@
+Cambios pueden ser aplicados periódicamente. Se recomienda estar pendiente de las notificaciones. 
