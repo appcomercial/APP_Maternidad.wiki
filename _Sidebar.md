@@ -2,14 +2,14 @@ https://www.tutorialspoint.com/sdlc/index.htm
 https://www.tutorialspoint.com/es/software_engineering/index.htm
 
 
-SDLC - Modelo de cascada
-SDLC - Modelo iterativo
-SDLC - Modelo en espiral
-SDLC - Modelo V
-SDLC - Modelo de Big Bang
-SDLC - Modelo ágil
-SDLC - Modelo RAD
-SDLC - Prototipo de software
+## SDLC - Modelo de cascada
+## SDLC - Modelo iterativo
+## SDLC - Modelo en espiral
+## SDLC - Modelo V
+## SDLC - Modelo de Big Bang
+## SDLC - Modelo ágil
+## SDLC - Modelo RAD
+## SDLC - Prototipo de software
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 --------------------------
