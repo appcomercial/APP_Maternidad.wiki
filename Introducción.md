@@ -1,8 +1,4 @@
-# Bienvenido al wiki de aplicación. 
 
-
-***
- 
   
 ## Introducción  los procesos 
 
